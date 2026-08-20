@@ -1,8 +1,8 @@
 function Navbar() {
     return (
-        <nav>
-        <h2>Hardik</h2>
-        <div>
+        <nav className="navbar">
+        <h2>Hardik Chopra</h2>
+        <div className ="nav-links">
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>

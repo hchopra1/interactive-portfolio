@@ -2,11 +2,11 @@ function Skills() {
     const skills = ['Python', 'Java', 'C', 'JavaScript', 'HTML', 'CSS', 'Git']
  
     return (
-        <section id="skills">
+        <section id="skills" className="skills">
         <h2>Skills</h2>
-        <div>
+        <div className="skills-list">
             {skills.map((skill) => (
-                <p key={skill}>{skill}</p>
+                <p className="skill-badge" key={skill}>{skill}</p>
             ))}
         </div>
         </section>

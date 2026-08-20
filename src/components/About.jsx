@@ -1,6 +1,6 @@
 function About() {
     return (
-        <section id="about">
+        <section id="about" className="about">
             <h2>About Me</h2>
             <p>
                 I'm a computer engineering student at UC San Diego interested in software

@@ -12,18 +12,18 @@ function Projects() {
         }
     ]
     return (
-        <section id="projects">
+        <section id="projects" className="projects">
             <h2>My Projects</h2>
-            <div>
+            <p>Here are some of the projects I've worked on.</p>
+            <div className="project-grid">
                 {projects.map((project) => (
-                    <div key={project.title}>
+                    <div className="project-card" key={project.title}>
                         <h3>{project.title}</h3>
                         <p>{project.description}</p>
                         <p>{project.technology}</p>
                     </div>
                 ))}
             </div>
-            <p>Here are some of the projects I've worked on.</p>
         </section>
     )
 }

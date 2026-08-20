@@ -1,6 +1,6 @@
 function Hero() {
     return (
-        <section>
+        <section className="hero">
             <h1>Hi, I'm Hardik.</h1>
             <h2> Computer Engineering Student & Software Developer</h2>
             <p>
