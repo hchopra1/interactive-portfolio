@@ -1,14 +1,22 @@
+import { useState } from 'react'
+import SortingVisualizer from './SortingVisualizer'
+
 function Projects() {
+    
+    const [showVisualizer, setShowVisualizer] = useState(false)
+    
     const projects = [
         {
             title: 'Interactive Portfolio',
             description: 'A responsive portfolio with interactive programming demos.',
-            technology: 'React'
+            technology: 'React',
+            demo: "#"
         },
         {
             title: 'Sorting Visualizer',
             description: 'A visual demonstration of how sorting algorithms work.',
-            technology: 'JavaScript'
+            technology: 'JavaScript',
+            demo: "#"
         }
     ]
     return (
@@ -21,9 +29,18 @@ function Projects() {
                         <h3>{project.title}</h3>
                         <p>{project.description}</p>
                         <p>{project.technology}</p>
+                        {project.title === 'Sorting Visualizer' && (
+                            <button onClick={() => setShowVisualizer(true)}>
+                                View Demo
+                            </button>
+                            )}
                     </div>
                 ))}
             </div>
+
+            {showVisualizer && (
+            <SortingVisualizer />
+)}
         </section>
     )
 }

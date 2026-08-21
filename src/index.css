@@ -158,6 +158,17 @@ a {
   text-decoration: underline;
 }
 
+.bar {
+  width: 40px;
+  background-color: #2563eb;
+}
+
+.bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+}
+
 @media (max-width: 768px) {
   .navbar {
     padding: 20px;
