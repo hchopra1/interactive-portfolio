@@ -163,10 +163,22 @@ a {
   background-color: #2563eb;
 }
 
+.bar-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
 .bars {
   display: flex;
   align-items: flex-end;
-  gap: 10px;
+  justify-content: center;
+  gap: 12px;
+  height: 250px;
+}
+
+.active-bar {
+    background-color: orange;
 }
 
 @media (max-width: 768px) {
