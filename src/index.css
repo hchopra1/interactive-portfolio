@@ -33,6 +33,7 @@ a {
   text-decoration: none;
   font-size: 16px;
   font-weight: 500;
+  transition: color 0.2s ease;
 }
 
 .nav-links a:hover {
@@ -73,6 +74,12 @@ a {
   border-radius: 8px;
   width: fit-content;
   font-weight: 600;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.hero a:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
 }
 
 .about {
@@ -110,6 +117,12 @@ a {
   padding: 10px 16px;
   border-radius: 999px;
   margin: 0;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.skill-badge:hover {
+  transform: translateY(-2px);
+  background-color: #334155;
 }
 
 .projects {
@@ -131,6 +144,33 @@ a {
   background-color: #1e293b;
   padding: 24px;
   border-radius: 12px;
+  border: 1px solid #334155;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: #38bdf8;
+}
+
+.project-card h3 {
+  font-size: 24px;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.project-card p {
+  line-height: 1.6;
+  color: #cbd5e1;
+  margin-bottom: 16px;
+}
+
+.project-card .project-tech {
+  display: inline-block;
+  background-color: #334155;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 14px;
 }
 
 .contact {
@@ -175,6 +215,7 @@ a {
   justify-content: center;
   gap: 12px;
   height: 250px;
+  margin-top: 30px;
 }
 
 .active-bar {
@@ -197,6 +238,11 @@ a {
   cursor: not-allowed;
 }
 
+.sorting-visualizer h1 {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
 .projects button {
   background-color: #38bdf8;
   color: #0f172a;
@@ -214,6 +260,23 @@ a {
   background-color: #1e293b;
   border-radius: 12px;
 }
+
+.demo-button {
+  margin-top: 16px;
+  margin-left: 10px;
+  padding: 10px 16px;
+  background-color: #38bdf8;
+  color: #0f172a;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.demo-button:hover {
+    opacity: 0.85;
+}
+
 @media (max-width: 768px) {
   .navbar {
     padding: 20px;
@@ -248,5 +311,13 @@ a {
 
   .project-grid {
     grid-template-columns: 1fr;
+  }
+  
+  .bar {
+    width: 30px;
+  }
+
+  .bars {
+    gap: 8px;
   }
 }

@@ -28,9 +28,11 @@ function Projects() {
                     <div className="project-card" key={project.title}>
                         <h3>{project.title}</h3>
                         <p>{project.description}</p>
-                        <p>{project.technology}</p>
+                        <p className="project-tech">{project.technology}</p>
                         {project.title === 'Sorting Visualizer' && (
-                            <button onClick={() => setShowVisualizer(!showVisualizer)}>
+                            <button 
+                            className="demo-button"
+                            onClick={() => setShowVisualizer(!showVisualizer)}>
                                 {showVisualizer ? 'Close Demo' : 'View Demo'}
                             </button>
                             )}
