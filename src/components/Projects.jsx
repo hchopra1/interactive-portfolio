@@ -3,14 +3,14 @@ function Projects() {
         {
             title: 'Interactive Portfolio',
             description: 'A responsive portfolio with interactive programming demos.',
-            technology: 'React',
-            demo: null,
-            github: 'YOUR_PORTFOLIO_GITHUB_LINK'
+            technology: ['React', 'JavaScript', 'CSS'],
+            demo: 'https://interactive-portfolio-nu-smoky.vercel.app/',
+            github: 'YOUR_INTERACTIVE_PORTFOLIO_GITHUB_URL'
         },
         {
             title: 'Sorting Visualizer',
             description: 'A visual demonstration of how sorting algorithms work.',
-            technology: 'JavaScript',
+            technology: ['React', 'JavaScript'],
             demo: 'https://sorting-visualizer-iota-five.vercel.app/',
             github: 'https://github.com/hchopra1/sorting-visualizer'
         }
@@ -26,8 +26,14 @@ function Projects() {
                     <div className="project-card" key={project.title}>
                         <h3>{project.title}</h3>
                         <p>{project.description}</p>
-                        <p className="project-tech">{project.technology}</p>
-
+                        <div className="project-tech-list">
+                            {project.technologies.map((technology) => (
+                                <span className="project-tech" key={technology}>
+                                    {technology}
+                                </span>
+                            ))}
+                        </div>
+                        
                         <div className="project-links">
                             {project.demo && (
                                 <a
