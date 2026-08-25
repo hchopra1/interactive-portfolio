@@ -11,6 +11,8 @@ function SortingVisualizer() {
         const newNumbers = [...numbers]
 
         for (let j = 0; j < newNumbers.length - 1; j++) {
+            let swapped = false
+            
             for (let i = 0; i < newNumbers.length - 1 - j; i++) {
                 setActiveIndexes([i, i + 1])
                 if (newNumbers[i] > newNumbers[i + 1]) {
@@ -18,9 +20,14 @@ function SortingVisualizer() {
                     newNumbers[i] = newNumbers[i + 1]
                     newNumbers[i + 1] = temp
 
+                    swapped = true
                     setNumbers([...newNumbers])
                 }
                 await new Promise(resolve => setTimeout(resolve, 500))
+            }
+
+            if (!swapped) {
+                break
             }
         }
         setNumbers(newNumbers)
@@ -29,11 +36,16 @@ function SortingVisualizer() {
     }
 
     function resetNumbers() {
-        setNumbers([40, 15, 70, 25, 55])
+        const randomNumbers = Array.from({ length: 5 }, () =>
+            Math.floor(Math.random() * 61) + 20
+        )
+
+        setNumbers(randomNumbers)
+        setActiveIndexes([])
     }
 
     return (
-        <section>
+        <section className = "sorting-visualizer">
             <h1>Sorting Visualizer</h1>
 
             <button onClick={sortNumbers} disabled={isSorting}>

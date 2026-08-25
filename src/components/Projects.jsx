@@ -30,8 +30,8 @@ function Projects() {
                         <p>{project.description}</p>
                         <p>{project.technology}</p>
                         {project.title === 'Sorting Visualizer' && (
-                            <button onClick={() => setShowVisualizer(true)}>
-                                View Demo
+                            <button onClick={() => setShowVisualizer(!showVisualizer)}>
+                                {showVisualizer ? 'Close Demo' : 'View Demo'}
                             </button>
                             )}
                     </div>
@@ -39,8 +39,10 @@ function Projects() {
             </div>
 
             {showVisualizer && (
-            <SortingVisualizer />
-)}
+            <div className="demo-container">
+                <SortingVisualizer />
+            </div>
+            )}
         </section>
     )
 }
