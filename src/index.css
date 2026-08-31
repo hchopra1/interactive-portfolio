@@ -17,6 +17,10 @@ a {
   color: inherit;
 }
 
+section {
+  scroll-margin-top: 100px;
+}
+
 
 /* NAVBAR */
 
@@ -25,6 +29,11 @@ a {
   justify-content: space-between;
   align-items: center;
   padding: 20px 60px;
+
+  position: sticky;
+  top: 0;
+  background-color: #0f172a;
+  z-index: 1000;
 }
 
 .nav-links {
@@ -242,6 +251,24 @@ a {
   text-decoration: underline;
 }
 
+.contact-links {
+  display: flex;
+  gap: 20px;
+}
+
+/* FOOTER */
+
+.footer {
+  padding: 30px 60px;
+  border-top: 1px solid #334155;
+  text-align: center;
+  color: #94a3b8;
+}
+
+.footer p {
+  margin: 0;
+}
+
 
 /* MOBILE */
 
@@ -249,6 +276,7 @@ a {
   .navbar {
     padding: 20px;
     flex-direction: column;
+    gap: 16px;
   }
 
   .nav-links {
@@ -279,5 +307,9 @@ a {
 
   .project-grid {
     grid-template-columns: 1fr;
+  }
+
+  .footer {
+    padding: 30px 20px;
   }
 }
